@@ -1,1 +1,1 @@
-keyboard_check(ord("D"))
+iX = keyboard_check(ord("D")) - keyboard_check(ord("A"));
