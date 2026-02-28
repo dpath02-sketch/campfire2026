@@ -1,3 +1,4 @@
+cooldown -= 1
 sY += cGravity;
 iX = keyboard_check(ord("D")) - keyboard_check(ord("A"));
 if (place_meeting(x, y + 1, layer_tilemap_get_id("collision")))
@@ -28,11 +29,20 @@ else if (keyboard_check(ord("A")))
 {
 	sprite_index = Spr_BobL;
 }
-if (x > 1920)
+if (x > room_width)
 {
     room_goto(room_next(room));
 }
 else if (x < 0)
 {
 	room_goto(room_previous(room));
+}
+if (y > room_height)
+{
+    room_goto(room);
+}
+if (mouse_check_button(1) && cooldown < 0)
+{ 
+    instance_create_layer(x, y, "Instances", oBullet);
+    cooldown = 45;
 }

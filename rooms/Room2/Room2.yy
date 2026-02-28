@@ -7,24 +7,32 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_536D3182_1","path":"rooms/Room2/Room2.yy",},
-    {"name":"inst_1F1E26F2","path":"rooms/Room2/Room2.yy",},
+    {"name":"inst_D520046","path":"rooms/Room2/Room2.yy",},
+    {"name":"inst_1AECA80A","path":"rooms/Room2/Room2.yy",},
+    {"name":"inst_2F88BC73","path":"rooms/Room2/Room2.yy",},
+    {"name":"inst_436D1822","path":"rooms/Room2/Room2.yy",},
+    {"name":"inst_2AE3A5D8","path":"rooms/Room2/Room2.yy",},
   ],
   "isDnd":false,
   "layers":[
-    {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_536D3182_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_536D3182_1","objectId":{"name":"oBob","path":"objects/oBob/oBob.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.5,"scaleY":0.5,"x":64.0,"y":448.0,},
-        {"$GMRInstance":"v4","%Name":"inst_1F1E26F2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1F1E26F2","objectId":{"name":"oSpider","path":"objects/oSpider/oSpider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":800.0,},
+    {"$GMRTileLayer":"","%Name":"fordground","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"fordground","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":17,"SerialiseWidth":30,"TileCompressedData":[-510,0,],"TileDataFormat":1,},"tilesetId":{"name":"tBase","path":"tilesets/tBase/tBase.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+    {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+        {"$GMRInstance":"v4","%Name":"inst_536D3182_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_536D3182_1","objectId":{"name":"oBob","path":"objects/oBob/oBob.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.25,"scaleY":0.25,"x":64.0,"y":480.0,},
+        {"$GMRInstance":"v4","%Name":"inst_D520046","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_D520046","objectId":{"name":"oSpider","path":"objects/oSpider/oSpider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1184.0,"y":672.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1AECA80A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1AECA80A","objectId":{"name":"oSpider","path":"objects/oSpider/oSpider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":960.0,"y":416.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2F88BC73","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2F88BC73","objectId":{"name":"oSpider","path":"objects/oSpider/oSpider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1760.0,"y":480.0,},
+        {"$GMRInstance":"v4","%Name":"inst_436D1822","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_436D1822","objectId":{"name":"oSpider","path":"objects/oSpider/oSpider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":672.0,"y":416.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2AE3A5D8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2AE3A5D8","objectId":{"name":"oSpider","path":"objects/oSpider/oSpider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":576.0,"y":768.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRTileLayer":"","%Name":"collision","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"collision","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":17,"SerialiseWidth":30,"TileCompressedData":[
-          -30,4,-3,2,10,3,4,4,1,2,3,4,4,1,2,-17,4,-3,0,11,5,3,4,6,0,8,4,4,6,0,8,-3,4,3,1,2,3,-9,4,1,9,-4,0,17,
-          5,3,11,12,13,1,2,9,0,5,2,3,1,9,0,5,3,-7,4,1,9,-6,0,5,5,3,4,4,6,-5,0,2,8,6,-3,0,1,8,-6,4,1,9,-8,0,15,
-          5,3,4,11,12,14,0,10,12,13,11,14,0,10,13,-5,4,2,9,-2147483648,-9,0,1,5,-3,4,3,6,0,8,-3,4,3,11,12,13,-5,
-          4,3,9,-2147483648,-2147483648,-10,0,6,5,4,4,11,12,13,-10,4,1,9,-12,0,3,-2147483648,0,5,-13,2,1,9,-6,
-          0,-3,12,1,14,-26,0,-3,4,2,11,14,-22,0,2,10,13,-5,4,2,11,14,-20,0,2,10,13,-7,4,2,11,14,-18,0,2,10,13,
-          -9,4,2,11,14,-16,0,2,10,13,-11,4,2,11,14,-14,0,2,10,13,-13,4,2,11,14,-12,0,2,10,13,-15,4,1,11,-12,12,
-          -8,4,
+    {"$GMRTileLayer":"","%Name":"collision","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"collision","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":17,"SerialiseWidth":30,"TileCompressedData":[
+          -30,20,-9,25,-2,20,-3,25,-16,20,-3,0,11,21,7,10,13,0,11,20,20,13,0,11,-3,20,-3,25,-8,20,-2,25,-4,0,10,
+          21,10,10,2,10,25,25,23,0,21,-3,25,4,23,0,21,25,-6,20,2,25,23,-6,0,1,21,-3,22,1,23,-5,0,2,21,23,-3,0,
+          1,21,-6,25,1,23,-26,0,4,11,13,0,-2147483648,-26,0,4,11,13,-2147483648,-2147483648,-26,0,2,11,13,-11,
+          0,1,1,-6,2,4,3,0,0,1,-6,2,2,7,23,-4,0,-3,5,1,6,-3,0,1,21,-6,22,4,23,0,0,21,-6,22,1,23,-5,0,-4,20,1,6,
+          -22,0,3,4,5,5,-5,20,1,6,-20,0,1,4,-9,20,1,6,-7,0,4,4,5,5,6,-7,0,1,4,-11,20,1,6,-5,0,1,4,-4,20,1,6,-5,
+          0,1,4,-13,20,1,6,-3,0,1,4,-6,20,1,6,-3,0,1,4,-15,20,3,6,0,4,-8,20,3,6,0,4,-17,20,1,5,-10,20,1,5,-8,20,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tBase","path":"tilesets/tBase/tBase.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"Sprite7","path":"sprites/Sprite7/Sprite7.yy",},"stretch":true,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"Sprite7","path":"sprites/Sprite7/Sprite7.yy",},"stretch":true,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"Room2",
   "parent":{
@@ -34,7 +42,7 @@
   "parentRoom":null,
   "physicsSettings":{
     "inheritPhysicsSettings":false,
-    "PhysicsWorld":true,
+    "PhysicsWorld":false,
     "PhysicsWorldGravityX":0.0,
     "PhysicsWorldGravityY":0.0,
     "PhysicsWorldPixToMetres":0.1,
@@ -49,7 +57,7 @@
   },
   "sequenceId":null,
   "views":[
-    {"hborder":480,"hport":540,"hspeed":-1,"hview":540,"inherit":false,"objectId":{"name":"oBob","path":"objects/oBob/oBob.yy",},"vborder":270,"visible":true,"vspeed":-1,"wport":960,"wview":960,"xport":0,"xview":0,"yport":0,"yview":0,},
+    {"hborder":480,"hport":1080,"hspeed":-1,"hview":720,"inherit":false,"objectId":{"name":"oBob","path":"objects/oBob/oBob.yy",},"vborder":270,"visible":true,"vspeed":-1,"wport":1920,"wview":1280,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
