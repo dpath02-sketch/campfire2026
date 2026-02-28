@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"OBullet",
+  "%Name":"oBullet",
   "eventList":[],
   "managed":true,
-  "name":"OBullet",
+  "name":"oBullet",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -27,10 +27,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"Spr_Bullet",
-    "path":"sprites/Spr_Bullet/Spr_Bullet.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }
