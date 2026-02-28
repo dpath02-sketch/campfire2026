@@ -22,10 +22,10 @@
   "name":"Dineth-Jerome-Rashan-Campfire",
   "resources":[
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Spr_Bob","path":"sprites/Spr_Bob/Spr_Bob.yy",},},
+    {"id":{"name":"Spr_Bullet","path":"sprites/Spr_Bullet/Spr_Bullet.yy",},},
     {"id":{"name":"Spr_Monster","path":"sprites/Spr_Monster/Spr_Monster.yy",},},
     {"id":{"name":"Spr_Stone","path":"sprites/Spr_Stone/Spr_Stone.yy",},},
-    {"id":{"name":"Sprite4","path":"sprites/Sprite4/Sprite4.yy",},},
-    {"id":{"name":"Sprite5","path":"sprites/Sprite5/Sprite5.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
