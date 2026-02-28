@@ -1,2 +1,3 @@
 var iX = 0;
 var iY = 0;
+var speed = 10;
