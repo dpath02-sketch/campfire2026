@@ -8,9 +8,15 @@
     "children":[],
     "name":"Default",
   },
+<<<<<<< HEAD
   "defaultScriptType":0,
   "Folders":[
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+=======
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+>>>>>>> e0d8883b64718cdcca78e110e70b718e963d0925
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[],
@@ -21,6 +27,7 @@
   },
   "name":"Dineth-Jerome-Rashan-Campfire",
   "resources":[
+    {"id":{"name":"oBob","path":"objects/oBob/oBob.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Spr_Monster","path":"sprites/Spr_Monster/Spr_Monster.yy",},},
     {"id":{"name":"Spr_Stone","path":"sprites/Spr_Stone/Spr_Stone.yy",},},
